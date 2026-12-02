@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "account": "demo",
+  "records": [
+    {
+      "id": "demo-1",
+      "account_handle": "demo",
+      "title": "Midnight Echo",
+      "metadata": {
+        "lyrics": "Under the stars we find our way",
+        "style": "Synth pop",
+        "model": "v4",
+        "type": "generate",
+        "duration": 180
+      },
+      "liked": true
+    },
+    {
+      "id": "demo-2",
+      "account_handle": "demo",
+      "title": "Midnight Echo – Alternate",
+      "metadata": {
+        "lyrics": "Under the stars we find our way",
+        "style": "Ambient pop",
+        "model": "v5",
+        "type": "cover",
+        "duration": 195
+      },
+      "source_song_id": "demo-1"
+    }
+  ]
+}
