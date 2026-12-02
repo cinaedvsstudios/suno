@@ -13,7 +13,10 @@
         "type": "generate",
         "duration": 180
       },
-      "liked": true
+      "liked": true,
+      "organon_tags": [],
+      "organon_notes": "",
+      "organon_preferred": false
     },
     {
       "id": "demo-2",
@@ -26,7 +29,10 @@
         "type": "cover",
         "duration": 195
       },
-      "source_song_id": "demo-1"
+      "source_song_id": "demo-1",
+      "organon_tags": [],
+      "organon_notes": "",
+      "organon_preferred": false
     }
   ]
 }
